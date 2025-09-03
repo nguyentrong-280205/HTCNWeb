@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index 1</title>
+    <style>
+        table, th, td {
+            border: 2px solid black;
+        }
+        .row {
+            margin: 3px 0px 3px 0px ;
+        }
+    </style>
+</head>
+<body>
+    <p><b>Họ và tên:</b>Nguyễn Đình Trọng</p>
+    <p><b>Ngày sinh:</b>28/02/2005</p>
+    <img src="../index1/img/myself.jpg" width="150px" height="200px" alt="myself">
+    <p><b>Sở thích:</b>được đi du lịch mọi nơi</p>
+    <p>Tôi là một người sống khá là hướng nội, sống đúng với nội tâm của mình và không 
+        làm theo bất cứ thứ gì mà tôi không thích. Tôi thích cuộc sống an nhàn và sống bên 
+        gia đình của mình.
+    </p>
+    <p><b>Các môn học yêu thích của tôi:</b></p>
+    <ul>
+        <li>Kỹ thuật lập trình</li>
+        <li>Phân tích dữ liệu và giải thuật</li>
+        <li>Hệ thống và công nghệ web</li>
+    </ul>
+    <table>
+        <caption><b>Thời khóa biểu</b></caption>
+        <tr>
+            <th>Thứ</th>
+            <th>Môn học</th>
+            <th>Giờ học</th>
+            <th>Phòng học</th>
+        </tr>
+        <tr>
+            <th>Thứ 2</th>
+            <td>Kỹ thuật lập trình</td>
+            <td>8:00 - 10:30</td>
+            <td>H3.01</td>
+        </tr>
+        <tr>
+            <th>Thứ 3</th>
+            <td>Phân tích dữ liệu và giải thuật</td>
+            <td>13:00 - 15:30</td>
+            <td>H5.06</td>
+        </tr>
+        <tr>
+            <th>Thứ 4</th>
+            <td>Hệ thống công nghệ web</td>
+            <td>16:00 - 18:30</td>
+            <td>A5.06</td>
+        </tr>
+        <tr>
+            <th>Thứ 5</th>
+            <td>Phân tích thiết kế hệ thống</td>
+            <td>7:00 - 9:30</td>
+            <td>V10.06</td>
+        </tr>
+        <tr>
+            <th>Thứ 7</th>
+            <td>An toàn thông tin</td>
+            <td>14:30 - 16:00</td>
+            <td>H7.02</td>
+        </tr>
+    </table>
+    <p><b>Form đăng kí thông tin cá nhân</b></p>
+    <form action="Đăng kí">
+        <div class="row">
+            <label for="name">Nhập họ tên:</label>
+            <input type="text" id="name" name="name">
+        </div>
+        <div class="row">
+            <label for="sdt">Nhập số điện thoại:</label>
+            <input type="text" id="sdt" name="sdt">
+        </div>
+        <div class="row">
+            <label for="email">Nhập email:</label>
+            <input type="text" id="email" name="email">
+        </div>
+        <div class="row">
+            <label for="gt">Giới tính:</label>
+            <input type="radio" id="nam" name="gt" value="Nam">
+            <label for="gt">Nam</label>
+            <input type="radio" id="nu" name="gt" value="Nữ">
+            <label for="gt">Nữ</label>
+        </div>
+        <div class="row">
+            <input type="button" value="Gửi thông tin">
+        </div>
+    </form>
+    <a href="../index1/index1.html">Trang chủ</a>
+</body>
+</html>

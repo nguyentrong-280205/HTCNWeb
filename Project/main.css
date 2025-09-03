@@ -1,0 +1,14 @@
+#id1 {
+        color : blue;
+        font-size: 50px;
+    }
+.cl1 {
+    color : pink;
+    font-size: 30px;
+}
+:root {
+    --text-color: red;
+}
+li{
+    color: var(--text-color);
+}

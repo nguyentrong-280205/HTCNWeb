@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test</title>
+    <style>
+        input {
+            margin: 5px;
+        }
+    </style>
+    <script>
+        function xuLy(){
+            ip = document.getElementById("text");
+            div = document.getElementById("content");
+
+            div.innerText = "Xin Chào: " + ip.value;
+        }
+        function cong(){
+            a = document.getElementById("a")
+            b = document.getElementById("b")
+            kq = document.getElementById("kq")
+
+            kq.value = parseFloat(a.value) + parseFloat(b.value)
+        }
+        function tru(){
+            a = document.getElementById("a")
+            b = document.getElementById("b")
+            kq = document.getElementById("kq")
+
+            kq.value = a.value - b.value
+        }
+        function nhan(){
+            a = document.getElementById("a")
+            b = document.getElementById("b")
+            kq = document.getElementById("kq")
+
+            kq.value = a.value * b.value
+        }
+        function chia(){
+            a = document.getElementById("a")
+            b = document.getElementById("b")
+            kq = document.getElementById("kq")
+
+            kq.value = a.value / b.value
+        }
+        function changeColorBlue(){
+            var div = document.getElementById("my_div")
+            div.style = "background-color: blue"
+        }
+        function changeColorYellow(){
+            var div = document.getElementById("my_div")
+            div.style = "background-color: yellow"
+        }
+    </script>
+</head>
+<body>
+    Nhập họ tên của bạn: <input type="text" id="text" onchange="xuLy()">
+    <div id="content">
+        Xin Chào: 
+    </div>
+    <h1>Nhập phép toán cần tính</h1>
+    <input type="text" id="a"> <br>
+    <input type="text" id="b"> <br>
+    <input type="text" id="kq"> <br>
+    <button onclick="cong()"> + </button> | 
+    <button onclick="tru()"> - </button> |
+    <button onclick="nhan()"> * </button> |
+    <button onclick="chia()"> / </button>  
+    <hr>
+
+    <div style="background-color: yellow;" id="my_div" onmouseover="changeColorBlue()" onmouseleave="changeColorYellow()">
+        aaaaaa
+        <hr>
+        bbbbbbb
+        <hr>
+        ccccc
+    </div>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+    <!-- Phần đầu -->
+    <head>
+        <title>New-Project</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="main.css">
+        <!-- phần này là của CSS -->
+        <!-- kiểu 1: Internal(sử dụng cặp thẻ style trong chính file HTML được gọi là Internal) -->
+        <!-- kiểu 2: External(viết ở file CSS không cần sử dụng style được gọi là External) -->
+        <!-- kiểu 3: Inline(viết trực tiếp trong dòng được gọi là External
+        VD: <h1 style = color: red; font-size: 20px> Tiêu đề </h1>) -->
+        <!-- <style>
+            h1 {
+                color : red;
+                font-size: 50px;
+            }
+        </style> -->
+        <style>
+            html {
+                font-size: 40px;
+            }
+            h1{
+                font-size: 1rem;
+            }
+        </style>
+        
+        <style>
+            .box {
+                width: 100px;
+                height: 100px;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .box1 {
+                background-color: red;
+            }
+            .box2 {
+                background-color: orange;
+                /* padding thì tăng kích thước xung quanh */
+                padding: 10px 20px 12px 16px;
+                /* border tạo khung viền */
+                border:10px solid #333;
+                /* margin là kéo khoảng cách giữa các box */
+                margin-top: 20px;
+            }
+        </style>
+        <style>
+            .background {
+                width: 100%;
+                height: 90vh;
+                background-image: linear-gradient(0, rgba(0, 255, 255, 0.5), rgba(255, 180, 0, 0.5)),
+                url(https://scontent-hkg1-2.xx.fbcdn.net/v/t39.30808-6/449075776_794491339461385_5718742492166593888_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s2048x2048&_nc_cat=103&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEEdZposwLY3oWkpvFlr6LHQb4jImYQf3lBviMiZhB_eTunfj5ikzOS2BFUwUqZ_TWQO1RffYTon70eZOduxV9a&_nc_ohc=-HQd_LOr7SkQ7kNvwFCDy-Y&_nc_oc=AdkU8IXGiO9m1daQNSd5fNkBt9-fZ93rzJACfjpMrePuSaTKtmsxqp8w79ZYVgXPhMM&_nc_zt=23&_nc_ht=scontent-hkg1-2.xx&_nc_gid=BUabV82KpPgiRiy3C7k_-Q&oh=00_AfPpK9RTJTJGuCJj9e7Dkkb40FUS7HJZhopVn5dwL4brgg&oe=6869CDD2);
+                background-size: 650px;
+                /* background-size: contain; */
+                background-repeat: no-repeat;
+            }
+        </style>
+    </head>
+    <!-- Phần thân -->
+    <!-- có thêm thẻ div dùng để tạo ra 1 khối để vao quanh một nội dung trong body -->
+    <body>
+        <div class="box box1">Box1</div>
+        <div class="box box2">Box2</div>
+        <div class="background"></div>
+        <div>
+            <!-- Attribute có nghĩa là khi trỏ chuột vào tiêu đề thì nó sẽ hiện ra đoạn text trong title -->
+            <h1 title="Attribute" id="id1">Tiêu đề (thường chỉ được sử dụng 1 lần trong trang web, tiêu đề chính, bự nhất)</h1>
+            <h2 class="cl1">Cũng là tiêu đề nhưng càng về sau là càng bé lại</h2>
+            <h2 class="cl1">Tiêu đề 2</h2>
+        </div>
+        <div>
+            <p>Paragraph là dùng để viết nội dung........</p>
+        </div>
+        <!-- dùng để tạo ra 1 ô trong web để nhập dữ liệu -->
+        <input type="text"> 
+        <!-- dùng để tạo ra ô vuông để đánh dấu tích -->
+        <input type="checkbox">
+        <!-- dùng để tạo ra ô chọn hình tròn (thêm name vào thì chọn được 1 trong nhiều ô) -->
+        <input name="Gender" type="radio">
+        <input name="Gender" type="radio">
+        <input name="Gender" type="radio">
+
+        <!-- Tạo ra 1 cái ô để ấn vào  -->
+        <button>Đăng kí</button>
+        <img src="image/myself.jpg" alt="" width="150" height="200">
+        <a href="https://www.youtube.com/watch?v=AzmdwZ6e_aM&list=PL_-VfJajZj0U9nEXa4qyfB4U5ZIYCMPlz&index=7">Thẻ này sẽ chuyển tới 1 trang khác</a>
+        <ul>
+            <li>HTML, CSS là gì?</li>
+            <li>Cài đặc môi trường</li>
+            <li>Làm quen với Dev tool</li>
+            <li>Tạo ra các trang HTML</li>
+        </ul>
+        <table>
+            <thead>
+                <th>STT</th>
+                <th>Name</th>
+                <th>MSSV</th>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Đình Trọng</td>
+                    <td>23669941</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Đình Trọng 2</td>
+                    <td>2366994111</td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>

@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+    margin: 0 auto;
+}
+
+.container {
+    position: relative;
+    width: 80%;
+    height: 600px;
+    background: linear-gradient(to bottom, #87cefa, #7aa2ca);
+    ;
+}
+
+nav {
+    width: 100%;
+    height: 10%;
+    border-bottom: 5px dotted white;
+}
+
+nav ul li {
+    list-style: none;
+    display: inline-block;
+    font-size: 22px;
+    margin: 20px;
+    align-items: center;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+nav .p {
+    position: absolute;
+    color: white;
+    font-size: 35px;
+    top: 5px;
+    right: 30px;
+    text-shadow: 0 0 5px blue, 0 0 10px blue, 0 0 20px blue;
+}
+
+section {
+    width: 100%;
+    height: 78%;
+}
+
+section .left {
+    width: 50%;
+    height: 100%;
+    float: left;
+}
+.left h1 {
+    color: white;
+    font-size: 35px;
+    margin: 30px 0px 15px 20px;
+}
+.left p {
+    color: white;
+    margin-left: 10px;
+}
+form {
+    padding-left: 60px;
+    margin-top: 10px;
+    color: white;
+}
+input, textarea {
+    width: 300px;
+}
+form table {
+    width: 100%;
+    /* border-spacing: 5px; */
+}
+
+form table input,
+select,
+textarea {
+    border: 2px solid blue;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 80px;
+}
+
+.submit {
+    margin-left: 230px;
+}
+
+section .right {
+    width: 50%;
+    height: 100%;
+    float: left;
+}
+
+
+.right img {
+    margin: 30px 0px 15px 30px;
+}
+.right #id1 {
+    font-size: 35px;
+    color: blue;
+    margin-left: 100px;
+    text-shadow: 5px 5px 3px blue;
+}
+.right #id2 {
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    color: blue;
+    margin-left: 110px;
+}
+
+footer {
+    width: 100%;
+    height: 12%;
+    border-top: 5px dotted white;
+    color: white;
+    display: flex;
+    flex-direction: column;  
+    justify-content: center;  /* căn giữa theo chiều dọc */
+    align-items: center;      /* căn giữa theo chiều ngang */
+    text-align: center;
+}
+footer p {
+    margin: 3px 0;
+}
