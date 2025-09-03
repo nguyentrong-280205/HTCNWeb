@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+    margin: 0 auto;
+}
+.container {
+    width: 960px;
+    height: 900px;
+    font-family: 'Times New Roman';
+}
+nav {
+    width: 100%;
+    height: 40px;
+    background-color: #a9050c;
+    font-family: Arial;
+    color: white;
+}
+nav ul li{
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+}
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+}
+header {
+    width: 100%;
+    height: 320px;
+}
+.main {
+    width: 960px;
+    height: 400px;
+}
+.main section {
+    width: 60%;
+    height: 400px;
+    float: left;
+    color: black;
+}
+.section_left_title {
+    width: 60%;
+    padding: 10px;
+    border-bottom: 2px solid black;
+    position: relative;
+    margin-left: 0;
+}
+#p_section {
+    padding: 10px;
+}
+.box1 {
+    width: 75%;
+    margin-left: 10px;
+    display: flex;
+}
+.box1 p {
+    margin-left: 5px;
+    font-size: 18px;
+}
+.main aside {
+    width: 40%;
+    height: 400px;
+    float: left;
+    background-color:  #eff0f2 ;
+}
+aside ul {
+    padding: 0;
+}
+aside ul li {
+    list-style: none;
+    background-color: black ;
+    margin-bottom: 3px;
+}
+aside ul li a {
+    text-decoration: none;
+    font-size: 18px;    
+    color: white;
+    margin-left: 0;
+}
+.aside_right_title {
+    width: 100%;
+    padding: 10px;
+    border-bottom: 2px solid black;
+    position: relative;
+    margin-left: 0;
+}
+form input, select {
+    width: 95%;
+    height: 30px;
+    align-items: center ;
+    margin-top: 20px;
+}
+.timkiem {
+    width: 100%;
+    margin: 30px 0px 0px 0px;
+    display: flex;
+    font-size: 20px;
+}
+.timkiem p {
+    margin-left: 0;
+}
+.timkiem button {
+    margin-right: 0;
+    width: 90px;
+    height: 30px;
+    border: 1px solid black;
+    background-color: black;
+    border-radius: 5px;
+    color: white;
+}
+footer {
+    width: 100%;
+    height: 100px;
+    background-color: black;
+    text-align: center ;
+    color: white;
+    font-size: 20px;
+}
